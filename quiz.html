@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body onload="checkAuth()">
+  <div class="container">
+    <div class="quiz-card">
+      <div class="header">
+        <h2>Welcome to the Quiz</h2>
+        <button onclick="logout()" class="logout-btn">Logout</button>
+      </div>
+
+      <div id="question" class="question">Loading question...</div>
+
+      <div id="options" class="options">
+        <button class="option-btn" onclick="selectOption(0)"></button>
+        <button class="option-btn" onclick="selectOption(1)"></button>
+        <button class="option-btn" onclick="selectOption(2)"></button>
+        <button class="option-btn" onclick="selectOption(3)"></button>
+      </div>
+
+      <div id="score" class="score-display">Score: 0</div>
+    </div>
+  </div>
+
+  <!-- Firebase SDKs -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+
+  <!-- Scripts -->
+  <script src="auth.js"></script>
+  <script src="questions.js"></script>
+  <script src="quiz.js"></script>
+</body>
+</html>

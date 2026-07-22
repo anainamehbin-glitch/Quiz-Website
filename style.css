@@ -1,0 +1,64 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f7f7f7;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 500px;
+  width: 100%;
+  padding: 20px;
+}
+
+.quiz-card {
+  background: white;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 4px 25px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.quiz-card h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+input[type="text"], input[type="email"], input[type="password"] {
+  width: 90%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+button.login-btn, .option-btn, .logout-btn {
+  margin: 10px 5px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  background-color: #ff6f61;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button.login-btn:hover, .option-btn:hover, .logout-btn:hover {
+  background-color: #e85c50;
+}
+
+.option-btn {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+}
+
+.score-display {
+  margin-top: 20px;
+  font-weight: bold;
+  color: #444;
+}
+

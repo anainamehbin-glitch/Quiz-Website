@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body onload="checkAuth(); displayUser();">
+  <div class="container">
+    <div class="quiz-card">
+      <h2>Welcome, <span id="user-email">Loading...</span></h2>
+      <p>You are now logged in.</p>
+      <button onclick="logout()" class="login-btn">Log Out</button>
+      <br><br>
+      <a href="quiz.html" class="login-btn">Start Quiz</a>
+    </div>
+  </div>
+
+  <!-- Firebase SDKs -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+
+  <!-- Firebase Auth Handling -->
+  <script src="auth.js"></script>
+</body>
+</html>
